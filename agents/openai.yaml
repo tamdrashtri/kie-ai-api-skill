@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kie.ai API"
+  short_description: "Use Kie.ai APIs through OpenAPI specs"
+  default_prompt: "Use $kie-ai-api to find and call the right Kie.ai API endpoint."
